@@ -1,0 +1,15 @@
+:root {
+  --ma-color-primary: #1a73e8;
+  --ma-color-danger: #d93025;
+  --ma-color-surface: rgba(255, 255, 255, 0.95);
+  --ma-color-surface-dark: rgba(32, 33, 36, 0.92);
+  --ma-color-text: #202124;
+  --ma-color-text-secondary: #5f6368;
+  --ma-color-border: rgba(0, 0, 0, 0.12);
+  --ma-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  --ma-radius: 12px;
+  --ma-radius-sm: 8px;
+  --ma-z-canvas: 2147483645;
+  --ma-z-toolbar: 2147483646;
+  --ma-z-notifications: 2147483647;
+}

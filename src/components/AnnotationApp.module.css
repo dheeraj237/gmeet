@@ -1,0 +1,27 @@
+.toggleButton {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: var(--ma-z-toolbar);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ma-color-surface);
+  border: none;
+  box-shadow: var(--ma-shadow);
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  transition: transform 0.2s;
+}
+
+.toggleButton:hover {
+  transform: scale(1.1);
+}
+
+.toggleButton:active {
+  transform: scale(0.95);
+}

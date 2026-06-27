@@ -1,0 +1,14 @@
+#meet-annotator-root *,
+#meet-annotator-root *::before,
+#meet-annotator-root *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#meet-annotator-root button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font: inherit;
+}
